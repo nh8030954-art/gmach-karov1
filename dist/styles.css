@@ -179,6 +179,8 @@ img { max-width: 100%; }
 .mobile-menu-button { display: none; width: 44px; height: 44px; border-radius: 12px; background: var(--canvas); }
 .mobile-menu-button svg { width: 23px; height: 23px; }
 .mobile-menu { width: var(--shell); margin: 0 auto; padding: 2px 0 14px; display: grid; border-top: 1px solid var(--line); }
+/* Preserve the HTML hidden state: the mobile menu must not render until opened. */
+.mobile-menu[hidden] { display: none !important; }
 .mobile-menu a, .mobile-menu button { min-height: 46px; padding: 10px 4px; border: 0; background: transparent; text-align: right; font-weight: 700; }
 
 .accessibility-fab {
